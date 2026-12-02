@@ -1,4 +1,17 @@
 
+## 2026-12-02 | Bull -> Bull | PROFIT [session_state]
+| Metric | Value |
+|--------|-------|
+| OHLC | O:25801 H:25814 L:25537 C:25621 |
+| Gap | -0.36% (strong_below_cpr) |
+| CPR | 25919 - 25971 (W=52 pts) |
+| Call 26350 CE | SAFE (+536 pts) |
+| Put 25450 PE | SAFE (+87 pts) |
+| Range | actual 277 vs VIX-implied 386 pts (0.718x) |
+| Direction | Up -> Down (WRONG) |
+| Regime | Bull -> Bull (PERSISTED) |
+| 10d Win Rate | 0% (Call: 0% | Put: 0%) |
+
 ## 2026-11-13 | Bull -> Bull | PROFIT [session_state]
 | Metric | Value |
 |--------|-------|

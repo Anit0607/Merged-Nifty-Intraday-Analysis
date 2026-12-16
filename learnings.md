@@ -1,4 +1,17 @@
 
+## 2026-12-16 | Sideways -> Sideways | PROFIT [session_state]
+| Metric | Value |
+|--------|-------|
+| OHLC | O:25791 H:25880 L:25696 C:25779 |
+| Gap | -0.42% (strong_below_cpr) |
+| CPR | 25911 - 25933 (W=21 pts) |
+| Call 26350 CE | SAFE (+470 pts) |
+| Put 25400 PE | SAFE (+296 pts) |
+| Range | actual 184 vs VIX-implied 366 pts (0.503x) |
+| Direction | Sideways -> Sideways (CORRECT) |
+| Regime | Sideways -> Sideways (PERSISTED) |
+| 10d Win Rate | 0% (Call: 0% | Put: 0%) |
+
 ## 2026-12-15 | Bull -> Sideways | PROFIT [session_state]
 | Metric | Value |
 |--------|-------|

@@ -1,6 +1,6 @@
 {
-  "date": "24 Dec 2026",
-  "date_iso": "2026-12-24",
+  "date": "25 Dec 2026",
+  "date_iso": "2026-12-25",
   "prev_high": 25496.25,
   "prev_low": 25253.0,
   "prev_close": 25280.400390625,
@@ -17,10 +17,10 @@
   "regime": "Bear",
   "persistence": 0.8623,
   "escape": 0.1377,
-  "prob_up": 7,
-  "prob_side": 63,
+  "prob_up": 4,
+  "prob_side": 66,
   "prob_down": 30,
-  "vix": 12.654999732971191,
+  "vix": 12.65999984741211,
   "exp_high": 25502,
   "exp_low": 25059,
   "conf_overall": 49

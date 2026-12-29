@@ -1,4 +1,17 @@
 
+## 2026-12-29 | Bear -> Bear | PROFIT [session_state]
+| Metric | Value |
+|--------|-------|
+| OHLC | O:25401 H:25429 L:25142 C:25275 |
+| Gap | +0.50% (strong_above_cpr) |
+| CPR | 25278 - 25285 (W=7 pts) |
+| Call 25600 CE | SAFE (+171 pts) |
+| Put 24700 PE | SAFE (+442 pts) |
+| Range | actual 287 vs VIX-implied 227 pts (1.266x) |
+| Direction | Down -> Down (CORRECT) |
+| Regime | Bear -> Bear (PERSISTED) |
+| 10d Win Rate | 0% (Call: 0% | Put: 0%) |
+
 ## 2026-12-24 | Bear -> Bear | PROFIT [session_state]
 | Metric | Value |
 |--------|-------|
